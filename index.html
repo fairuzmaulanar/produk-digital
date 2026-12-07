@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>KaryaLokal — Etalase Produk Digital &amp; Kelas</title>
+  <meta name="description" content="Template bisnis siap pakai, panduan praktis, dan kelas intensif untuk kreator serta UMKM.">
+  <meta name="theme-color" content="#F5C542">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="KaryaLokal — Etalase Produk Digital &amp; Kelas">
+  <meta property="og:description" content="Template bisnis siap pakai, panduan praktis, dan kelas intensif untuk kreator serta UMKM.">
+  <meta property="og:image" content="icons/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://script.google.com" crossorigin>
+  <link rel="preconnect" href="https://script.googleusercontent.com" crossorigin>
+  <link rel="preconnect" href="https://lh3.googleusercontent.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css?v=1.0.0">
+  <link rel="stylesheet" href="css/landing.css?v=1.0.0">
+  <script src="js/config.js?v=1.0.0"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Lewati ke konten utama</a>
+  <div id="demoBar"></div>
+
+  <!-- 1. NAVBAR -->
+  <header class="nav" id="nav">
+    <div class="container">
+      <a href="#beranda" class="brand" id="brandLink" aria-label="Beranda">
+        <span class="brand-mark" id="brandMark"></span>
+        <span class="brand-name" id="brandName">KaryaLokal</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#beranda" class="active">Beranda</a>
+        <a href="#produk">Produk</a>
+        <a href="#hasil-kelas">Hasil Kelas</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#kelas">Kelas</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+      <div class="nav-act">
+        <button class="icon-btn" type="button" id="btnSearch" aria-label="Cari produk" aria-expanded="false"></button>
+        <a class="btn btn-primary nav-cta" id="navCta" href="#kontak" target="_blank" rel="noopener"></a>
+        <button class="icon-btn nav-burger" type="button" id="btnMenu" aria-label="Buka menu"></button>
+      </div>
+    </div>
+    <div class="search-panel" id="searchPanel" hidden>
+      <div class="container row">
+        <label class="input-icon" style="display:block">
+          <span class="sr-only">Cari produk</span>
+          <span id="searchIc"></span>
+          <input class="input" type="search" id="searchInput" placeholder="Cari produk atau kelas..." autocomplete="off">
+        </label>
+        <button class="btn btn-light btn-sm" type="button" id="searchClose">Tutup</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 2. HERO SLIDESHOW -->
+    <section class="hero" id="beranda" aria-roledescription="carousel" aria-label="Sorotan">
+      <div class="deco deco-1" aria-hidden="true" data-ic="leaf"></div>
+      <div class="deco deco-2" aria-hidden="true" data-ic="sparkles"></div>
+      <div class="container hero-wrap">
+        <button class="hero-arrow prev" type="button" id="heroPrev" aria-label="Slide sebelumnya" hidden></button>
+        <button class="hero-arrow next" type="button" id="heroNext" aria-label="Slide berikutnya" hidden></button>
+        <div class="hero-stage" id="heroStage">
+          <div class="slide is-active" aria-hidden="true">
+            <div class="slide-text">
+              <div class="sk sk-mustard" style="width:220px;height:28px;border-radius:999px"></div>
+              <div class="sk sk-mustard" style="width:92%;height:52px"></div>
+              <div class="sk sk-mustard" style="width:70%;height:52px"></div>
+              <div class="sk sk-mustard sk-line" style="width:85%"></div>
+              <div class="sk sk-mustard sk-line" style="width:60%"></div>
+              <div style="display:flex;gap:14px"><div class="sk sk-mustard" style="width:170px;height:52px;border-radius:999px"></div><div class="sk sk-mustard" style="width:150px;height:52px;border-radius:999px"></div></div>
+            </div>
+            <div class="slide-media"><div class="blob sk sk-mustard" style="border-color:transparent"></div></div>
+          </div>
+        </div>
+        <div class="dots" id="heroDots" role="tablist" aria-label="Pilih slide"></div>
+      </div>
+      <div class="wave wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 64" preserveAspectRatio="none"><path d="M0 32C120 56 240 8 360 28C480 48 600 12 720 30C840 48 960 6 1080 26C1200 46 1320 14 1440 32V64H0V32Z" fill="currentColor"/></svg>
+      </div>
+    </section>
+
+    <!-- 3. TENTANG + ETALASE PRODUK -->
+    <section class="sec">
+      <div class="container">
+        <div class="intro" id="intro">
+          <div class="txt">
+            <div class="sk" style="width:60%;height:44px"></div>
+            <div class="sk sk-line"></div><div class="sk sk-line" style="width:90%"></div><div class="sk sk-line" style="width:70%"></div>
+            <div class="stats"><div class="sk" style="height:104px;border-radius:24px"></div><div class="sk" style="height:104px;border-radius:24px"></div></div>
+          </div>
+          <div class="pic"><div class="frame sk"></div></div>
+        </div>
+
+        <div id="produk">
+          <div class="sec-head">
+            <div>
+              <h2 class="t-h1">Etalase Produk &amp; Kelas</h2>
+              <p id="produkSub">Pilih produk digital atau kelas online sesuai tahap bisnis Anda.</p>
+            </div>
+          </div>
+          <div class="grid3 snap" id="produkGrid">
+            <div class="pcard"><div class="thumb sk"></div><div class="sk sk-line" style="width:40%"></div><div class="sk" style="height:28px;width:80%"></div><div class="sk sk-line"></div><div class="sk" style="height:44px;border-radius:999px"></div></div>
+            <div class="pcard"><div class="thumb sk"></div><div class="sk sk-line" style="width:40%"></div><div class="sk" style="height:28px;width:80%"></div><div class="sk sk-line"></div><div class="sk" style="height:44px;border-radius:999px"></div></div>
+            <div class="pcard"><div class="thumb sk"></div><div class="sk sk-line" style="width:40%"></div><div class="sk" style="height:28px;width:80%"></div><div class="sk sk-line"></div><div class="sk" style="height:44px;border-radius:999px"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. HASIL KELAS -->
+    <section class="sec sec-tight-top" id="hasil-kelas">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h2 class="t-h1">Hasil Kelas</h2>
+            <p>Karya nyata dan pertumbuhan penjualan dari peserta yang sudah mempraktikkan materi.</p>
+          </div>
+        </div>
+        <div class="grid3 snap" id="hasilGrid">
+          <div class="rcard"><div class="thumb sk"></div><div class="sk" style="height:28px;width:70%"></div><div class="sk sk-line"></div></div>
+          <div class="rcard"><div class="thumb sk"></div><div class="sk" style="height:28px;width:70%"></div><div class="sk sk-line"></div></div>
+          <div class="rcard"><div class="thumb sk"></div><div class="sk" style="height:28px;width:70%"></div><div class="sk sk-line"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. TESTIMONI -->
+    <section class="band" id="testimoni">
+      <div class="wave wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 48" preserveAspectRatio="none"><path d="M0 0H1440V24C1320 42 1200 6 1080 24C960 42 840 6 720 24C600 42 480 6 360 24C240 42 120 6 0 24V0Z" fill="currentColor"/></svg>
+      </div>
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h2 class="t-h1">Kata Mereka</h2>
+            <p id="testiSub">Pengalaman alumni dan pembeli produk digital kami.</p>
+          </div>
+          <div class="carousel-nav">
+            <button type="button" id="tPrev" aria-label="Testimoni sebelumnya"></button>
+            <button type="button" id="tNext" aria-label="Testimoni berikutnya"></button>
+          </div>
+        </div>
+        <div class="ttrack" id="testiTrack" tabindex="0" aria-label="Daftar testimoni">
+          <div class="tcard"><div class="sk sk-line" style="width:40%"></div><div class="sk sk-line"></div><div class="sk sk-line"></div><div class="sk" style="height:56px;width:60%;border-radius:999px"></div></div>
+          <div class="tcard"><div class="sk sk-line" style="width:40%"></div><div class="sk sk-line"></div><div class="sk sk-line"></div><div class="sk" style="height:56px;width:60%;border-radius:999px"></div></div>
+          <div class="tcard"><div class="sk sk-line" style="width:40%"></div><div class="sk sk-line"></div><div class="sk sk-line"></div><div class="sk" style="height:56px;width:60%;border-radius:999px"></div></div>
+        </div>
+        <div class="tdots" id="tDots" aria-hidden="true"></div>
+      </div>
+      <div class="wave wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 48" preserveAspectRatio="none"><path d="M0 24C120 6 240 42 360 24C480 6 600 42 720 24C840 6 960 42 1080 24C1200 6 1320 42 1440 24V48H0V24Z" fill="currentColor"/></svg>
+      </div>
+    </section>
+
+    <!-- 6. KELAS, KURIKULUM & VIDEO -->
+    <section class="sec" id="kelas">
+      <div class="container kelas-grid" id="kelasGrid">
+        <div class="kelas-info">
+          <div class="sk sk-line" style="width:30%"></div><div class="sk" style="height:44px;width:80%"></div>
+          <div class="sk sk-line"></div><div class="sk sk-line" style="width:80%"></div>
+          <div class="sk" style="height:64px;border-radius:16px"></div><div class="sk" style="height:64px;border-radius:16px"></div>
+        </div>
+        <div class="video-col"><div class="video sk"></div></div>
+      </div>
+    </section>
+
+    <!-- 7. CTA BAND -->
+    <section class="sec sec-tight-top" id="kontak">
+      <div class="container"><div class="cta" id="cta"><div class="txt"><div class="sk" style="height:44px;width:70%;background:#C66A1D"></div></div></div></div>
+    </section>
+  </main>
+
+  <!-- 8. FOOTER -->
+  <footer class="foot" id="footer"></footer>
+
+  <a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Chat admin di WhatsApp"></a>
+  <div class="mcta" id="mcta" aria-hidden="true">
+    <div class="info"><b id="mctaTitle">Siap mulai?</b><span id="mctaSub">Pilih produk &amp; kelas</span></div>
+    <a class="btn btn-primary" href="#produk" tabindex="-1">Beli Sekarang</a>
+  </div>
+
+  <script src="js/icons.js?v=1.0.0" defer></script>
+  <script src="js/core.js?v=1.0.0" defer></script>
+  <script src="js/landing.js?v=1.0.0" defer></script>
+</body>
+</html>
